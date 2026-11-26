@@ -1,0 +1,27 @@
+{
+  "name": "RemotesPlus",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "RemoteSpyServer": {
+        "$path": "src/Server/RemoteSpyServer.lua"
+      },
+      "RemoteSpyBootstrap": {
+        "$path": "src/Server/Bootstrap.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "RemoteSpyClient": {
+          "$path": "src/Client/RemoteSpyClient.client.lua"
+        }
+      }
+    }
+  }
+}
